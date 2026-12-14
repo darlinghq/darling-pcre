@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/pcre/tree/pcre-12
+https://github.com/apple-oss-distributions/pcre/tree/pcre-21
 
 ## Updating Source
 
